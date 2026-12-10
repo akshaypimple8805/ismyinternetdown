@@ -305,7 +305,7 @@
               return { ok: false, ips: [], ms: r.ms, status: -1 };
             });
           }),
-        NE().probeNoCors("https://" + host + "/favicon.ico?_=" + Date.now())
+        NE().probeNoCors("https://" + host + "/?_=" + Date.now())
       ]).then(function (res) {
         var dns = res[0];
         var web = res[1];
