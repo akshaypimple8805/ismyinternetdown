@@ -1,0 +1,18 @@
+# IsMyInternetDown
+
+> Free, zero-tracking client-side internet outage detector, Wi-Fi connected no internet troubleshooter, Web-based packet loss & jitter tester, continuous stability monitor, website down checker, and DNS outage diagnostic suite at https://ismyinternetdown.maharashtraboardsolutions.net/.
+
+## Key Tools & URLs
+- Flagship Instant Connectivity Triage (72 Languages): https://ismyinternetdown.maharashtraboardsolutions.net/
+- Wi-Fi Connected, No Internet Wizard: https://ismyinternetdown.maharashtraboardsolutions.net/wifi-connected-no-internet/
+- Packet Loss & Bufferbloat Test: https://ismyinternetdown.maharashtraboardsolutions.net/packet-loss-test/
+- Continuous Internet Stability & Drop Monitor (CSV Log): https://ismyinternetdown.maharashtraboardsolutions.net/internet-stability-monitor/
+- Website Down Checker (Browser + DoH Dual-Path): https://ismyinternetdown.maharashtraboardsolutions.net/website-down-checker/
+- DNS Outage Checker (1.1.1.1 vs 8.8.8.8 DoH Benchmark): https://ismyinternetdown.maharashtraboardsolutions.net/dns-outage-checker/
+- Ping & Jitter Latency Test: https://ismyinternetdown.maharashtraboardsolutions.net/ping-jitter-test/
+- All Tools Hub: https://ismyinternetdown.maharashtraboardsolutions.net/tools/
+
+## Technical & Privacy Architecture
+- Runs 100% locally in your browser using native `navigator.onLine`, `navigator.connection`, CORS-enabled DNS-over-HTTPS (`cloudflare-dns.com`, `dns.google`), and `no-cors` / same-origin edge timing probes.
+- Zero CAPTCHAs, zero Turnstile walls, zero account logins, zero IP logging.
+- Developed by Akshay Pimple (https://akshaypimple8805.github.io/).

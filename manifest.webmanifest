@@ -1,0 +1,16 @@
+{
+  "name": "IsMyInternetDown",
+  "short_name": "InternetCheck",
+  "description": "Instant browser internet outage detector, Wi-Fi connected no internet wizard, packet loss test, DNS outage check, and continuous uptime monitor.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f9f8",
+  "theme_color": "#0f766e",
+  "icons": [
+    {
+      "src": "/assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
