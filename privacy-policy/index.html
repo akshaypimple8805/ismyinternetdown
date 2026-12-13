@@ -38,16 +38,26 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Privacy Policy</h1>
-      <p><strong>Last updated:</strong> December 10, 2026</p>
-      <h2>1. Zero-Server Telemetry Architecture</h2>
-      <p>All internet outage checks, Wi-Fi captive checks, DNS-over-HTTPS benchmarks, packet loss bursts, and CSV stability logs run 100% client-side inside your browser. IsMyInternetDown never transmits or stores your IP address, MAC address, ISP credentials, or checked URLs on our servers. Browser theme preference (Day or Night mode) is stored locally under <code>net_theme_v1</code>.</p>
-      <h2>2. Third-Party Advertising (Google AdSense &amp; Cookies)</h2>
-      <p>Where enabled, Google and third-party vendors may use cookies or web beacons to serve relevant advertisements based on prior visits to this website or other sites across the internet. Users may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>. Review how Google handles information from sites using its services at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use our services</a>.</p>
-      <h2>3. GDPR, EEA/UK, CCPA/CPRA &amp; COPPA Rights</h2>
-      <p>Visitors in the EEA, United Kingdom, and California retain full rights to withdraw consent, disable non-essential advertising cookies in their browser, or request deletion of direct email correspondence sent to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>. IsMyInternetDown is not directed toward children under age 13 (COPPA) and knowingly collects zero data from minors.</p>
-    </article>
+<style>
+.net-leg{padding-block:8px 18px}
+.net-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#059669);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.net-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.net-box{min-width:0;padding:16px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.net-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.net-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.net-field input,.net-field select,.net-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:760px){.net-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card net-leg">
+  <span class="net-tag">Zero Traffic Logging</span>
+  <h1>Privacy Policy</h1>
+  <p><em>Effective Date: December 13, 2026 &bull; Last updated: December 13, 2026</em></p>
+  <p>Latency figures and reachability timers execute locally inside your browser session and are never compiled into ISP logs or subscriber histories.</p>
+  <div class="net-grid2">
+    <div class="net-box"><h3>Google AdSense Partner Sites</h3><p>Google uses advertising cookies across visits; inspect <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">https://policies.google.com/technologies/partner-sites</a> and manage preferences in <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener">Google Ads Settings</a>.</p></div>
+    <div class="net-box"><h3>GDPR, CCPA &amp; COPPA</h3><p>Zero personal profiles sold (CCPA). EEA/UK users manage cookie choices locally and can delete voluntary emails to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (GDPR). Not directed at minors under 13 (COPPA).</p></div>
+  </div>
+</article>
   </main>
   <footer class="footer">
     <div class="footer-inner">

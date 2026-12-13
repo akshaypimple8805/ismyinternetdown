@@ -38,18 +38,26 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>About IsMyInternetDown</h1>
-      <p><strong>Last updated:</strong> December 10, 2026</p>
-      <p>IsMyInternetDown is built and maintained by <strong>Akshay Pimple</strong>, an independent web systems and telemetry developer focused on fast, browser-native diagnostics that work cleanly even on weak connections. When a connection drops or stalls, visitors should get an honest multi-layer diagnosis in under one second without fighting verification gates, cluttered pop-ups, or invasive tracking scripts.</p>
-      <h2>How Our Connectivity Diagnostics Work &amp; Verification</h2>
-      <p>Unlike legacy outage sites that query domains from remote datacenter servers and mistakenly flag popular apps offline when Web Application Firewalls block datacenter IPs, IsMyInternetDown executes real HTTP/Fetch, CORS-enabled DNS-over-HTTPS (<code>1.1.1.1</code> and <code>8.8.8.8</code>), and captive-redirect probes directly from your browser session. That architectural choice makes every latency, jitter, and reachability result reflect the exact path your laptop or phone uses.</p>
-      <h2>Accuracy Limits &amp; Technical Boundaries</h2>
-      <p>Browser sandboxes prohibit raw ICMP ping sockets and low-level UDP packet crafting from standard HTTPS origins. To ensure zero false impressions, our Packet Loss and Ping tools measure uncached HTTPS/DoH transaction bursts and round-trip variance (`ms`), which reliably surface residential bufferbloat, DNS dropouts, and ISP throttling while noting these sandbox limits clearly.</p>
-      <h2>Zero-Tracking Privacy &amp; Editorial Policy</h2>
-      <p>All live tests execute strictly inside your local tab. We do not log IP addresses, ISP names, MAC addresses, or probed hostnames. Non-intrusive ad slots, where enabled, help fund ongoing hosting and maintenance. Technical corrections or accessibility suggestions reported to <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> are reviewed and verified against live browser telemetry within 24 to 48 hours.</p>
-      <p>Creator profiles: <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> | <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a></p>
-    </article>
+<style>
+.net-leg{padding-block:8px 18px}
+.net-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#059669);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.net-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.net-box{min-width:0;padding:16px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.net-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.net-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.net-field input,.net-field select,.net-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:760px){.net-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card net-leg">
+  <span class="net-tag">Client-Side Connectivity Probe</span>
+  <h1>How IsMyInternetDown Distinguishes Wi-Fi Drops From Server Outages</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <p>When a website refuses to load, half the frustration is not knowing whether your router stalled or a remote platform went offline. Built by independent developer <strong>Akshay Pimple</strong>, <strong>IsMyInternetDown</strong> (<code>https://ismyinternetdown.maharashtraboardsolutions.net/</code>) runs dual browser <code>navigator.onLine</code> state monitoring alongside timing-measured edge probes in milliseconds.</p>
+  <div class="net-grid2">
+    <div class="net-box"><h3>Live Reachability &amp; RTT Latency</h3><p>Measures real HTTP round-trip response latency right inside your browser session so intermittent packet drops show immediately.</p></div>
+    <div class="net-box"><h3>Privacy-Clean Support &amp; AdSense</h3><p>Runs free without ISP account logins, supported cleanly via Google AdSense. Connect worldwide (<a href="/contact/">Contact Desk</a>, <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a>, 24 to 48h SLA): <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Portfolio</a> &bull; <a href="https://github.com/akshaypimple8805" target="_blank" rel="noopener">GitHub</a> &bull; <a href="https://www.instagram.com/_akshay_pimpale/?hl=en" target="_blank" rel="noopener">Instagram</a> &bull; <a href="https://mr.quora.com/profile/Akshay-Pimpale-14" target="_blank" rel="noopener">Quora</a>.</p></div>
+  </div>
+</article>
   </main>
   <footer class="footer">
     <div class="footer-inner">

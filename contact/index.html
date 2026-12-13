@@ -38,24 +38,51 @@
     </div>
   </header>
   <main class="container">
-    <article class="content-card">
-      <h1>Contact IsMyInternetDown</h1>
-      <p><strong>Last updated:</strong> December 10, 2026 | <strong>Support Coverage:</strong> Worldwide (24 to 48 hour response SLA)</p>
-      <p>Spotted a false alarm on a specific ISP, a broken translation in one of our 72 languages, or a mobile layout issue? Reach out directly via email at <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> or validate your feedback using the form below.</p>
-      <form id="contactFeedbackForm" class="card" style="box-shadow:none;">
-        <div class="ctrl-grid">
-          <div class="ctrl-box"><label for="cfName">Your Name</label><input id="cfName" type="text" class="text-input" required placeholder="Alex Morgan"></div>
-          <div class="ctrl-box"><label for="cfEmail">Email Address</label><input id="cfEmail" type="email" class="text-input" required placeholder="you@example.com"></div>
-        </div>
-        <div class="ctrl-box" style="margin-bottom:12px;">
-          <label for="cfMsg">Diagnostic Bug or Suggestion</label>
-          <textarea id="cfMsg" rows="4" class="text-input" style="height:auto;padding:10px;" required placeholder="Describe your browser, issue, or suggested feature..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-primary">Validate &amp; Send Feedback</button>
-        <p id="contactFormStatus" class="verdict-detail" hidden style="margin-top:10px;font-weight:600;color:var(--ok);"></p>
+<style>
+.net-leg{padding-block:8px 18px}
+.net-tag{display:inline-block;padding:3px 10px;border-radius:6px;background:var(--ok-bg,#ecfdf5);color:var(--ok,#059669);border:1px solid var(--ok-bd,#a7f3d0);font-size:.73rem;font-weight:800;text-transform:uppercase;margin-bottom:8px}
+.net-grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin:15px 0}
+.net-box{min-width:0;padding:16px;border-radius:10px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff)}
+.net-field{display:flex;flex-direction:column;gap:5px;margin-bottom:10px;min-width:0}
+.net-field label{font-size:.82rem;font-weight:700;color:var(--muted,#475569)}
+.net-field input,.net-field select,.net-field textarea{width:100%;min-width:0;padding:9px 11px;border-radius:8px;border:1px solid var(--border,#cbd5e1);background:var(--bg,#fff);font:inherit}
+@media(max-width:760px){.net-grid2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<article class="content-card net-leg">
+  <span class="net-tag">Connectivity Diagnostics Desk</span>
+  <h1>Report a Probe Anomaly or Feature Request</h1>
+  <p><em>Last updated: December 13, 2026</em></p>
+  <div class="net-grid2">
+    <div class="net-box">
+      <form id="contactFeedbackForm">
+        <div class="net-field"><label for="fbName">Your Name</label><input id="fbName" type="text" required placeholder="Your name"></div>
+        <div class="net-field"><label for="fbTopic">Issue</label><select id="fbTopic"><option>Latency Probe Issue</option><option>False Offline Reading</option><option>Language / UI Suggestion</option></select></div>
+        <div class="net-field"><label for="fbMsg">Details</label><textarea id="fbMsg" rows="4" required placeholder="Share browser, mobile/fiber network type, and behavior..."></textarea></div>
+        <button type="submit" class="btn-primary">Prepare Email Locally</button>
+        <div id="contactFormStatus" hidden style="margin-top:10px;font-weight:700"></div>
       </form>
-      <p>Direct developer contact: <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> | <a href="https://akshaypimple8805.github.io/" target="_blank" rel="noopener">Developer Portfolio</a></p>
-    </article>
+    </div>
+    <aside class="net-box">
+      <h3>Quick Network Checklist</h3>
+      <p>Browser privacy extensions or corporate firewalls blocking cross-origin test fetches can report false drops. Test in an incognito window or reach <a href="mailto:marathijosh143@gmail.com">marathijosh143@gmail.com</a> (24 to 48h Worldwide remote response).</p>
+    </aside>
+  </div>
+</article><script>
+(function(){
+  var f=document.getElementById("contactFeedbackForm");
+  if(!f||f.dataset.legalBound)return;
+  f.dataset.legalBound="1";
+  f.addEventListener("submit",function(e){
+    e.preventDefault();
+    var st=document.getElementById("contactFormStatus");
+    var n=(document.getElementById("fbName")||document.querySelector("#contactFeedbackForm input[type=text]")||{}).value||"";
+    var tp=(document.getElementById("fbTopic")||document.querySelector("#contactFeedbackForm select")||{}).value||"Feedback";
+    var ms=(document.getElementById("fbMsg")||document.querySelector("#contactFeedbackForm textarea")||{}).value||"";
+    var href="mailto:marathijosh143@gmail.com?subject="+encodeURIComponent("["+document.title.split("|")[0].trim()+"] "+tp)+"&body="+encodeURIComponent("Name: "+n+"\n\n"+ms);
+    if(st){st.hidden=false;st.innerHTML='Prepared locally with zero server upload. <a href="'+href+'">Open in your email app</a> or write to marathijosh143@gmail.com.';}
+  });
+})();
+</script>
   </main>
   <footer class="footer">
     <div class="footer-inner">
