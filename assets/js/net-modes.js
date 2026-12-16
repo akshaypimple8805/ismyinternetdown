@@ -466,7 +466,7 @@
       }
       if (out) {
         out.hidden = false;
-        out.textContent = "Thank you! Your report has been validated. For urgent follow-ups, write directly to marathijosh143@gmail.com (24-48h response SLA).";
+        out.textContent = "Thank you! Your report has been validated. For urgent follow-ups, write directly to kpimple234+net@gmail.com (24-48h response SLA).";
       }
       form.reset();
     });
